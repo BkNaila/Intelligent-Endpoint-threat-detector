@@ -8,9 +8,20 @@ Built as a Final Year Project (PFE) at **USTHB — Computer science Faculty**, i
 
 ## Screenshots
 
+### Dashboard
+Real-time security score, active alerts, monitored processes, network connections, and top suspicious processes ranked by threat score.
 ![Dashboard](DashAlerte.png)
+
+### Event Logs
+Live stream of all system events (process, file, registry, network), filterable by category.
 ![Event Logs](Logs.png)
+
+### Process Graph
+Visual graph of inter-process relationships in real time — up to 50 nodes and 80 edges, with save/load support.
 ![Process Graph](Graphe.png)
+
+### AI Assistant
+Proactive chatbot that reacts to each alert automatically, provides context, answers predefined questions, and offers MITRE ATT&CK references and remediation recommendations.
 ![AI Assistant](ChatBot.png)
 
 ---
