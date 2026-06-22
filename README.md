@@ -40,3 +40,38 @@ Built as a Final Year Project (PFE) at **USTHB — Faculté d'Informatique**, in
 ---
 
 ## Project Structure
+Src/
+
+├── Backend_CPP/        # C++ backend (ETW, engines, ONNX inference)
+
+├── MySecurityAssistant_Global/
+
+│   └── MyEDR/
+
+│       ├── MyEDR.Core/           # Shared models
+
+│       ├── MyEDR.Infrastructure/ # IPC client
+
+│       └── MyEDR.WPF/            # Desktop UI
+
+└── Shared/             # Common event structures
+
+Tools/
+
+└── convert_onnx.py     # XGBoost → ONNX export script
+
+---
+
+## Requirements
+
+- Windows 10/11 (x64)
+- Administrator privileges (required for ETW)
+
+---
+
+## Authors
+
+- [@BkNaila](https://github.com/BkNaila) — Boukazia Naila
+- Meftahi Yasmine
+- Radji Racha
+- Rekhis Mohamed Zinedine
