@@ -2,7 +2,7 @@
 
 A Windows desktop EDR (Endpoint Detection & Response) application that monitors system activity in real time and detects Advanced Persistent Threats (APTs) using machine learning.
 
-Built as a Final Year Project (PFE) at **USTHB — Faculté d'Informatique**, in collaboration with **Algérie Télécom**.
+Built as a Final Year Project (PFE) at **USTHB — Computer science Faculty**, in collaboration with **Algérie Télécom**.
 
 ---
 
