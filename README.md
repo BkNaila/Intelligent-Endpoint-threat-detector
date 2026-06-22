@@ -65,8 +65,6 @@ Tools/
 ## Requirements
 
 - Windows 10/11 (x64)
-- Administrator privileges (required for ETW)
-
 ---
 
 ## Authors
